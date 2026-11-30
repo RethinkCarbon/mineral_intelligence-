@@ -1,0 +1,22 @@
+{
+  "id": "gsp-punjab-mineral-map-2003-overlay",
+  "title": "Historical mineral map \u00b7 GSP 2003",
+  "url": "/overlays/punjab-gsp-2003-mineral-map.png",
+  "bounds": [
+    [
+      27.268164263913665,
+      66.06592732381183
+    ],
+    [
+      34.57325485209398,
+      78.37673936581106
+    ]
+  ],
+  "crs": "EPSG:4326",
+  "sourceWidth": 7169,
+  "sourceHeight": 4254,
+  "webWidth": 4500,
+  "webHeight": 2670,
+  "attribution": "Geological Survey of Pakistan \u2014 Mineral Map of Punjab (Bhutta, Jaleel & Alam, 2003). Historical image overlay; not licence or lease data.",
+  "note": "Historical, approximate mineral context; symbols do not show current licences or land availability."
+}
