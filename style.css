@@ -11,12 +11,16 @@
 .activities{grid-template-columns:1fr}.activities button{padding:22px 25px 22px 95px}.activity-icon{position:absolute;left:23px;top:23px;display:flex;flex-direction:column;gap:8px}.activities p{margin-bottom:15px}.activities button:nth-last-child(2):after{display:block}.activities button:last-child:after{display:none}
 
 /* Collapsible sidebar + map page chrome */
-.sidebar-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
-.side-collapse-btn{width:32px;height:32px;border-radius:8px;border:1px solid #d7e0ce;background:#f1f4ec;color:#214d3f;font-size:14px;font-weight:700;cursor:pointer;flex-shrink:0}
+.sidebar-top{display:flex;align-items:center;margin-bottom:4px}
+.side-collapse-btn{width:36px;height:36px;border-radius:9px;border:1px solid #d7e0ce;background:#f1f4ec;color:#214d3f;font-size:15px;font-weight:700;cursor:pointer;flex-shrink:0;display:grid;place-items:center;line-height:1}
+.side-collapse-btn:hover{background:#e5ebde;border-color:#c5d2bb}
 .nav-section{margin:16px 12px 6px;font-size:9px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#8a947f}
 .sidebar .nav{gap:10px}
 .sidebar .nav .nav-label{flex:1}
 .sidebar .workspace{margin-top:10px;margin-bottom:4px;font-size:9px;letter-spacing:1.2px;text-transform:uppercase;color:#8a947f}
+.side-bottom{margin-top:auto;padding-top:16px;display:flex;flex-direction:column;gap:12px;align-items:stretch}
+.side-bottom-note{display:flex;align-items:flex-start;gap:10px}
+.side-bottom .side-collapse-btn{align-self:flex-start}
 .sidebar.collapsed{width:72px;padding:18px 10px;align-items:center}
 .sidebar.collapsed .brand-text,
 .sidebar.collapsed .workspace,
@@ -24,11 +28,12 @@
 .sidebar.collapsed .nav-label,
 .sidebar.collapsed .nav span:not(:first-child),
 .sidebar.collapsed .side-line,
-.sidebar.collapsed .side-bottom .nav-label{display:none}
+.sidebar.collapsed .side-bottom-note{display:none}
 .sidebar.collapsed .brand{padding:0;justify-content:center}
 .sidebar.collapsed .nav{justify-content:center;padding:10px 0;gap:0}
 .sidebar.collapsed .nav span{display:none}
-.sidebar.collapsed .side-bottom{justify-content:center;padding:8px 0}
+.sidebar.collapsed .side-bottom{align-items:center;padding:8px 0 0;width:100%}
+.sidebar.collapsed .side-collapse-btn{align-self:center}
 .main.side-collapsed{margin-left:72px}
 .main.map-page{min-height:100vh}
 @media(max-width:800px){
